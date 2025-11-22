@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Editar Compromisso</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Editar Compromisso</h1>
+
+<form id="form-editar">
+    <input type="hidden" id="edit-id">
+
+    <label>Título:</label>
+    <input type="text" id="edit-titulo" required>
+
+    <label>Descrição:</label>
+    <textarea id="edit-descricao" required></textarea>
+
+    <button id="btn-salvar" type="submit">Salvar</button>
+    <button id="btn-cancelar" type="button" onclick="window.location.href='index.html'">Cancelar</button>
+
+    <p id="msg-editar"></p>
+</form>
+
+<script src="script.js" defer></script>
+</body>
+</html>

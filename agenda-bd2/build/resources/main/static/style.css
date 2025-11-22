@@ -1,0 +1,343 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+h1 {
+    color: #333;
+}
+
+#lista-compromissos {
+    margin-top: 20px;
+}
+
+.card {
+    border: 1px solid #ccc;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    background: #fafafa;
+}
+
+.card strong {
+    display: inline-block;
+    width: 150px;
+}
+
+.btn-excluir {
+    background-color: #d9534f;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.btn-excluir:hover {
+    background-color: #c9302c;
+}
+
+#lista-pessoas {
+    list-style: none;
+    padding: 0;
+}
+
+#lista-pessoas li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6px;
+    background: #f3f3f3;
+    margin-bottom: 5px;
+    border-radius: 4px;
+}
+
+#add-area {
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+}
+
+#add-area input {
+    flex: 1;
+    padding: 6px;
+}
+
+.btn-remove {
+    background: #e57373; 
+    border: none;
+    padding: 4px 8px;
+    cursor: pointer;
+    color: white;
+    border-radius: 4px;
+}
+
+.btn-salvar {
+    margin-top: 20px;
+    background: #4caf50;
+    color: white;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 4px;
+}
+
+/* ESTILOS DO CALENDÁRIO     */
+#calendario-container {
+    width: 90%;
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+}
+
+#calendario-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+#calendario-header button {
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+#calendario {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#calendario th, #calendario td {
+    border: 1px solid #ddd;
+    width: 14%;
+    height: 110px;
+    vertical-align: top;
+    padding: 5px;
+}
+
+#calendario td {
+    position: relative;
+}
+
+.evento {
+    background-color: #007bff;
+    color: white;
+    padding: 2px 5px;
+    margin-top: 4px;
+    border-radius: 4px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+/* DETALHES DO EVENTO   */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+.modal {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    width: 350px;
+    max-width: 90%;
+    text-align: left;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+.modal h2 {
+    margin-top: 0;
+}
+
+.btn-fechar {
+    margin-top: 15px;
+    width: 100%;
+    padding: 8px;
+    background: #007bff;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* ===== ESTILO GERAL DOS BOTÕES ===== */
+button {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.2s ease;
+}
+
+/* Botão padrão (azul) */
+.btn {
+    background-color: #007bff;
+    color: white;
+}
+
+.btn:hover {
+    background-color: #0056b3;
+}
+
+/* Botão de sucesso (verde) */
+.btn-success {
+    background-color: #28a745;
+    color: white;
+}
+
+.btn-success:hover {
+    background-color: #1e7e34;
+}
+
+/* Botão de alerta/excluir (vermelho) */
+.btn-danger {
+    background-color: #d9534f;
+    color: white;
+}
+
+.btn-danger:hover {
+    background-color: #c9302c;
+}
+
+/* Botão secundário (cinza) */
+.btn-secondary {
+    background-color: #6c757d;
+    color: white;
+}
+
+.btn-secondary:hover {
+    background-color: #5a6268;
+}
+
+/* Botão pequeno (para listas e ícones) */
+.btn-sm {
+    padding: 4px 8px;
+    font-size: 12px;
+}
+
+/* ===== ESPECÍFICO PARA O CALENDÁRIO ===== */
+#calendario-header button {
+    padding: 6px 10px;
+    border-radius: 5px;
+    background-color: #007bff;
+    color: white;
+}
+
+#calendario-header button:hover {
+    background-color: #0056b3;
+}
+
+/* ======== FORMULÁRIO DE EDIÇÃO ======== */
+#form-editar {
+    max-width: 500px;
+    background: #ffffff;
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#form-editar label {
+    font-weight: bold;
+    color: #333;
+}
+
+#form-editar input[type="text"],
+#form-editar textarea {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+#form-editar textarea {
+    resize: vertical;
+    min-height: 90px;
+}
+
+/* Botões do formulário */
+#btn-salvar {
+    background-color: #28a745;
+    color: white;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+#btn-salvar:hover {
+    background-color: #1e7e34;
+}
+
+#btn-cancelar {
+    background-color: #6c757d;
+    color: white;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+#btn-cancelar:hover {
+    background-color: #5a6268;
+}
+
+#msg-editar {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* ======== FORMULÁRIO DE CADASTRO ======== */
+#form-adicionar {
+    max-width: 500px;
+    background: #ffffff;
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#form-adicionar label {
+    font-weight: bold;
+    color: #333;
+}
+
+#form-adicionar input[type="text"],
+#form-adicionar input[type="datetime-local"],
+#form-adicionar textarea {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+#form-adicionar textarea {
+    resize: vertical;
+    min-height: 90px;
+}
+
+#mensagem {
+    margin-top: 10px;
+    font-weight: bold;
+}

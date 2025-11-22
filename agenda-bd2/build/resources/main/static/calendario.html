@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Calendário</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Calendário de Compromissos</h1>
+
+<a href="index.html"><button class="btn btn-sucess">✏️ Editar compromissos</button></a>
+
+<div id="calendario-container">
+    <div id="calendario-header">
+        <button id="prev-mes">◀</button>
+        <h2 id="mes-ano"></h2>
+        <button id="next-mes">▶</button>
+    </div>
+
+    <table id="calendario">
+        <thead>
+        <tr>
+            <th>Dom</th>
+            <th>Seg</th>
+            <th>Ter</th>
+            <th>Qua</th>
+            <th>Qui</th>
+            <th>Sex</th>
+            <th>Sáb</th>
+        </tr>
+        </thead>
+        <tbody id="calendario-corpo">
+        </tbody>
+    </table>
+</div>
+
+<button onclick="window.location.href='index.html'">Voltar</button>
+
+<script src="script.js" defer></script>
+</body>
+</html>

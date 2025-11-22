@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Adicionar Compromisso</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Novo Compromisso</h1>
+
+    <form id="form-adicionar">
+        <label for="titulo">Título:</label>
+        <input type="text" id="titulo" required>
+
+        <label for="descricao">Descrição:</label>
+        <textarea id="descricao"></textarea>
+
+        <label for="horario">Horário (AAAA-MM-DDTHH:MM):</label>
+        <input type="datetime-local" id="horario" required>
+
+        <label for="pessoas">Pessoas envolvidas (separadas por vírgula):</label>
+        <input type="text" id="pessoas">
+
+        <button class="btn-success" type="submit">Salvar Compromisso</button>
+        <button class="btn-secondary" type="button" onclick="window.location.href='index.html'">Cancelar</button>
+
+        <p id="mensagem"></p>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>
